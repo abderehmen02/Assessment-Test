@@ -5,6 +5,10 @@
   --foreground: #171717;
   --primary: #ffce22;
   --textcolor: #1f2128;
+  --light-gray: #cdcdcd;
+  --gray: #bdbdbd;
+  --blue: #2469f6;
+  --light-blue: #5087f8;
 }
 
 @theme inline {
@@ -21,15 +25,15 @@
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
-
 /* fonts config */
 @theme inline {
   --font-montserrat: var(--font-montserrat);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-montserrat);
 }
 
 /* components config  */
@@ -40,5 +44,88 @@ body {
     border-radius: 4px;
     background-color: var(--primary);
     color: var(--textcolor);
+    font-size: 14px;
+    line-height: 130%;
   }
+  .primarySelectInput {
+    width: 23px;
+    height: 23px;
+    border-radius: 6px;
+  }
+  .disabeledPrimarySelectInput {
+    border: 1px solid var(--light-gray);
+  }
+  .disabeledPrimarySelectInput:hover {
+    border: 1px solid var(--gray);
+  }
+  .disabeledPrimarySelectInput:active {
+    box-shadow: 0 0 0 3px var(--blue);
+  }
+  .disabeledPrimarySelectInput.selectedIconPath {
+    stroke: white;
+  }
+  .disabeledPrimarySelectInput:hover
+    .disabeledPrimarySelectInput.selectedIconPath {
+    stroke: #e3e3e3;
+  }
+
+  .disabeledPrimarySelectInput:active
+    .disabeledPrimarySelectInput.selectedIconPath {
+    stroke: #e3e3e3;
+  }
+  .enabeledPrimarySelectInput {
+    border: none;
+    background-color: var(--blue);
+  }
+  .enabeledPrimarySelectInput:active {
+    border: none;
+    background-color: var(--light-blue);
+  }
+  .enabeledPrimarySelectInput.selectedIconPath {
+    stroke: white;
+  }
+  .seperatorContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 20px;
+    padding: 10px 15px;
+  }
+  .seperatorLine {
+    border: 0.7px solid rgba(205, 205, 205, 1);
+  }
+}
+
+.pageContainer {
+  background-color: white;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pagesListItemLayout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 370px;
+  height: 42px;
+}
+
+.pagesListItemText {
+  color: var(--textcolor);
+  font-size: 14px;
+  line-height: 130px;
+  text-transform: capitalize;
+}
+
+.pageContentLayout {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 0px;
+  width: fit-content;
+  border-radius: 6px;
+  box-shadow: 0px 8px 15px 0px rgba(20, 20, 20, 0.12);
+  box-shadow: 0px 0px 4px 0px rgba(20, 20, 20, 0.1);
 }
