@@ -36,6 +36,8 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-montserrat);
+  min-height: 100vh;
+  background-color: white;
 }
 
 /* components config  */
