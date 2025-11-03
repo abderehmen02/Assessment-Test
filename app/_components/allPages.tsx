@@ -1,16 +1,11 @@
+"use client";
 import { PrimarySelectInput } from "@/components/inputs";
 import React, { Dispatch, SetStateAction } from "react";
 import { pages } from "../config/main";
+import { useSelectedPages } from "@/store/pages";
 
-interface AllPagesProps {
-  setSelectedPages: Dispatch<SetStateAction<string[]>>;
-  selectedPages: string[];
-}
-
-export const AllPages: React.FC<AllPagesProps> = ({
-  selectedPages,
-  setSelectedPages,
-}) => {
+export const AllPages: React.FC = () => {
+  const { selectedPages, setSelectedPages } = useSelectedPages();
   const toggleAllPages = (val: boolean) => {
     // in case the user wants to select all the pages
     if (val === true) {

@@ -6,7 +6,7 @@ export interface PageInfo {
   name: string;
 }
 
-// data config
+// data config of all the pages
 export const pages: PageInfo[] = [
   {
     name: "Page 1",
