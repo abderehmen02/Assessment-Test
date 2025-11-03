@@ -3,6 +3,8 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --primary: #ffce22;
+  --textcolor: #1f2128;
 }
 
 @theme inline {
@@ -23,4 +25,20 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+/* fonts config */
+@theme inline {
+  --font-montserrat: var(--font-montserrat);
+}
+
+/* components config  */
+@layer components {
+  .primaryBtn {
+    width: 100%;
+    height: 40px;
+    border-radius: 4px;
+    background-color: var(--primary);
+    color: var(--textcolor);
+  }
 }
